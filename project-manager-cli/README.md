@@ -56,7 +56,7 @@ project-manager-cli/
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/kuriajosh777/Python-Project-Management-CLI-Tool.git
    cd project-manager-cli
    ```
 
